@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Feng Shui Stone",
+  "description": "Hệ Thống AI Định Giá SIM Số Đẹp & Phong Thủy Việt Nam",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
